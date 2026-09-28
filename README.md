@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives in the folder [`apify-local-maps-lead-enrichment`](https://github.com/florianrolke/community-resources/tree/main/apify-local-maps-lead-enrichment) of [florianrolke/community-resources](https://github.com/florianrolke/community-resources), together with all of Florian Rolke's community resources. This copy is archived (read-only) and stays online so existing links keep working. New fixes and updates happen in community-resources.
+
 # Apify Local Maps Lead Enrichment
 
 Reusable, industry-agnostic workflow for building local business lead lists from Google Maps data and enriching them into outreach-ready records.
